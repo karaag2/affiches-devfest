@@ -25,6 +25,6 @@ Une partie des photos est sous licence CC BY ou CC BY-SA : l'auteur doit être c
 
 ## Statut
 
-Série terminée. Affiches effectivement diffusées par GDG Niamey : [à confirmer].
+Série terminée, réalisée à la demande des organisateurs. Affiches effectivement diffusées : [à confirmer].
 
-Le site de l'événement est dans [devfest-niamey-2026](https://github.com/karaag2/devfest-niamey-2026).
+Le site de l'événement, pas encore publié, est dans [devfest-niamey-2026](https://github.com/karaag2/devfest-niamey-2026).
